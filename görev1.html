@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Gizli Görev</title>
+
+<style>
+body {
+    text-align:center;
+    font-family:Arial;
+    background:#111;
+    color:white;
+}
+input {
+    padding:10px;
+    font-size:18px;
+}
+button {
+    padding:10px;
+    font-size:18px;
+}
+</style>
+</head>
+
+<body>
+
+<h2>🔐 GİZLİ GÖREV PANELİ</h2>
+
+<p><b>İki kelime dokuz harf</b></p>
+
+<p id="ipuclari"></p>
+
+<input type="text" id="sifre" placeholder="Şifreyi Gir">
+<br><br>
+<button onclick="kontrol()">GÖNDER</button>
+
+<p id="sonuc"></p>
+
+<script>
+
+var hak = 0;
+
+function kontrol(){
+
+var s = document.getElementById("sifre").value.toLowerCase();
+
+if(s == "esmerkız"){
+document.getElementById("sonuc").innerHTML =
+"⏰ Cumartesi 13:10'da bekliyorum";
+}
+else{
+
+hak++;
+
+document.getElementById("sonuc").innerHTML =
+"❌ Yanlış şifre!";
+
+if(hak == 3){
+document.getElementById("ipuclari").innerHTML =
+"💡 İpucu: Aynada kendine bak";
+}
+
+}
+
+}
+
+</script>
+
+</body>
+</html>
